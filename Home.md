@@ -30,9 +30,9 @@ Ovaj projekt predstavlja napredni sustav za detekciju približavanja vozila bici
 
 - Vibra motor – Haptičko upozorenje korisniku
 
-## 📸 Galerija (opcionalno)
+## 📸 Vizualni prikaz sheme projekta
 
-Dodajte slike projekta u radu, sheme povezivanja, ili demonstracijske videozapise.
+![](https://github.com/MarcoMatijevic/RUS_Detekcija/blob/main/Diagrams/Pictures/vizualni%20prikaz%20sheme.png)
 
 ## 👥 Članovi tima
 
